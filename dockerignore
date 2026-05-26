@@ -1,0 +1,22 @@
+# Keep the image small and free of secrets / local artefacts
+.git
+.github
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+data/
+*.jsonl
+*.log
+*.sqlite3
+.env
+.env.local
+*.key
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+*.ipynb
+tests/
+.DS_Store
+README.md
+SCRIPT_VIDEO.md
