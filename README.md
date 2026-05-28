@@ -4,6 +4,12 @@
 > *simulées* à but pédagogique — pour entraîner les collaborateurs à reconnaître
 > les vraies attaques. Architecture **RAG agentique** (LLM + ChromaDB),
 > tracking temps réel et **garde-fous éthiques intégrés**.
+>
+> ### 📺 Vidéo de présentation du projet
+
+[![Regarder la vidéo](https://img.youtube.com/vi/EUIKB1t7308/maxresdefault.jpg)](https://www.youtube.com/watch?v=EUIKB1t7308)
+
+*Cliquez sur l'image pour lancer la vidéo explicative sur YouTube.*
 
 ![CI](https://github.com/USERNAME/phishguard-ai/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
